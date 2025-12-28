@@ -12,3 +12,17 @@ This manifest lists every cloned upstream repository and categorizes it for the 
 ## Oracle & Infrastructure (required)
 - `forks/chainlink-evm`: Reference implementation for integrating Chainlink feeds on EVM chains.
 - `forks/chainlink-ccip`: CCIP examples for cross-chain controls (parameter updates, emergency signaling).
+
+## Liquidity & Market-Making References (recommended)
+- `forks/hyper-evm-sync`: Demonstrates syncing Hyperliquid execution data to off-chain services.
+- `forks/hyperliquid-node`: Hyperliquid chain node tooling; useful for understanding their market infra.
+- `forks/hyperliquid-python-sdk` & `forks/hyperliquid-rust-sdk`: SDKs for ingesting Hyperliquid data and trading—adapt for hedging logic.
+- `forks/hyperliquid-stats` & `forks/hyperliquid-stats-web`: Dashboards and analytics patterns.
+- `forks/hyperliquid-ts-examples`: TypeScript samples for interacting with Hyperliquid APIs.
+- `forks/hyperliquid-block-importer`: Example of ingesting blocks/events for analytics.
+- `forks/order_book_server`: Illustrates centralized order book servicing; reuse ideas for internal MM infrastructure.
+
+## Alternative Protocol Reference (optional)
+- `forks/PerpDex`: Uniswap v4-based perpetual design. Use for design inspiration; not required for the initial Nomexis MVP but kept for future feature exploration.
+
+Keep this manifest updated as new forks are added or if any repo becomes deprecated.

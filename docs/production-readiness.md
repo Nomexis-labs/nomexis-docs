@@ -41,3 +41,5 @@ This checklist captures the outstanding work required to progress from the MVP d
 ## Compliance & User Support
 - [ ] Prepare KYC/AML stance and jurisdictional restrictions if required.
 - [ ] Create user support knowledge base referencing Nomexis-specific flows.
+
+Maintaining this checklist alongside the deployment plan ensures the team tracks both code and operational work necessary for safe MVP launch.

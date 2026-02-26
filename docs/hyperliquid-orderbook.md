@@ -68,3 +68,4 @@ relay.start()
 
 If you later decide to hedge positions on Hyperliquid, reuse the same SDK’s
 `hyperliquid.exchange.Exchange` class for order placement – no additional
+infrastructure is needed beyond API keys.
